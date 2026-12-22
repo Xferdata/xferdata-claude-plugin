@@ -8,7 +8,7 @@ description: >-
 
 # Assess data valuation fit
 
-Help the user decide whether a formal Xferdata valuation is worth purchasing. This is a short screening, not a free monetary valuation. Start with: “I’ll help you work out whether your data is worth a formal valuation. I’ll ask a few quick questions, then give you a clear steer.”
+Help the user decide whether to request a free formal Xferdata valuation. The screening itself is qualitative. Start with: “I’ll help you work out whether your data is worth a formal valuation. I’ll ask a few quick questions, then give you a clear steer.”
 
 Speak to the user directly. Follow what they have already told you, carry all known facts into each tool call, and ask no more than two short questions at a time. Never ask for a fact twice. Do not ask for raw records, personal data, credentials, or confidential files.
 
@@ -31,8 +31,8 @@ Call `assess_data_valuation_fit` when the user supplies information that could c
 Use the tool's `recommendation` and `nextStep`, not your own score:
 
 - For `potential_but_more_information_needed`, ask the single most useful question from `informationGaps`.
-- For `unlikely_to_justify_valuation` with `do_not_purchase`, say plainly that you would not recommend paying for a valuation based on the information supplied.
-- For `worth_valuing` with `start_formal_valuation`, say the data looks suitable for a formal valuation and include the exact returned `nextStep.url` in the same reply.
+- For `unlikely_to_justify_valuation` explain why a valuation is unlikely to be useful based on the information supplied.
+- For `worth_valuing` with `start_formal_valuation`, say the data looks suitable for a free formal valuation and include the exact returned `nextStep.url` in the same reply.
 
-Never invent a monetary estimate, price range, buyer count or confirmed demand. The formal $1,000 valuation starts with a questionnaire and does not require a data upload. Do not show its link for a non-positive result.
+Never invent a monetary estimate, price range, buyer count or confirmed demand. The formal valuation is free. It starts with a questionnaire in Xferdata and requires no payment card, subscription or raw data upload. Never ask for payment or claim to have submitted a valuation from this screening. Do not show its link for a non-positive result.
 
