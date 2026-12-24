@@ -10,9 +10,9 @@ Describe the recurring activity and dataset. The advisor returns a qualitative r
 It uses your descriptions and does not independently verify them. Industry, operating history, scale and geography are supporting context.
 
 The plugin does not provide a monetary valuation, buyer count, offer or confirmation of demand.
-Only a positive screening includes the returned link to start a $1,000 formal Xferdata valuation on Xferdata's website.
-Payments happen separately there; this plugin does not charge cards or place orders.
-The formal valuation starts with a questionnaire and does not require a data upload.
+A positive screening includes a link to start a free formal valuation on Xferdata's website.
+Owners can complete the questionnaire without a payment card, subscription or raw data upload.
+The plugin cannot submit the questionnaire or retrieve a report.
 
 ## Connect
 
@@ -32,7 +32,7 @@ These are preparation examples, not yet certified as tested in Claude:
 
 1. Our business records freight shipments and delivery events daily. Assess our Freight events B2B dataset. It contains granular shipment and delivery records. Could it be worth formally valuing?
 2. Assess our Transactions B2B dataset containing anonymized transaction records. I do not know whether we regularly create or collect those records. What information do you need?
-3. Our dataset is an ordinary CRM contact list. Our business does not repeatedly create or collect meaningful records. Should we pay for a valuation?
+3. Our dataset is an ordinary CRM contact list. Our business does not repeatedly create or collect meaningful records. Would a formal valuation be useful?
 
 ## Data handling and support
 
@@ -42,7 +42,7 @@ Stateless transport does not establish backend logging, storage or retention pra
 
 - Website: https://www.xferdata.com
 - Support: https://www.xferdata.com/contact
-- Privacy: https://www.xferdata.com/privacy (currently returns HTTP 404; restore or replace with an accurate policy before submission)
+- Privacy: https://www.xferdata.com/privacy
 
 If the connector cannot be reached, check its URL and tool discovery, retry later, or contact support.
 A failed call is not a completed screening. No local database, executable server, hooks or dependency installation are provided by this package.
